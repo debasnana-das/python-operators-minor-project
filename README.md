@@ -1,33 +1,36 @@
-# Python Operators Minor Project
+# Python Operators – Minor Project
 
-This repository contains a beginner-level Python programming assignment demonstrating the use of Python operators through 50 practical exercises.
+This project is part of my Python Programming minor project. It contains 50 small exercises that I completed to practise using operators in Python.
 
-## Topics Covered
+## What I covered
 
-1. Arithmetic operators
-2. Assignment operators
-3. Comparison operators
-4. Logical operators
-5. Membership operators
-6. Identity operators
+The questions are grouped into six sections:
 
-## Tools Used
+- Arithmetic operators
+- Assignment operators
+- Comparison operators
+- Logical operators
+- Membership operators
+- Identity operators
+
+Each question is written in Markdown, followed by its Python code in a separate cell. The notebook also includes the output from running the code.
+
+## Tools
 
 - Python 3
 - Jupyter Notebook
 
-## Project File
+## Running the notebook
 
-The main project is provided as a Jupyter Notebook. Each exercise is presented as a Markdown question followed by a separate Python code cell with its executed output.
-
-## How to Run
+You can open the notebook in Jupyter Notebook or upload it to [Google Colab](https://colab.research.google.com/).
 
 1. Download or clone this repository.
-2. Open `Python_Operators_Minor_Project.ipynb` using Jupyter Notebook or upload it to Google Colab.
-3. Run the cells in order.
+2. Open `Python_Operators_Minor_Project.ipynb`.
+3. Run the cells from top to bottom.
 
-No additional Python packages are required.
+The exercises use Python's built-in features, so no extra packages are needed.
 
-## Assignment Notes
+## Files
 
-The exercises use basic Python syntax and demonstrate the specified operator categories. The notebook is kept simple and focused on the assignment requirements.
+- `Python_Operators_Minor_Project.ipynb` – questions, code and outputs.
+
